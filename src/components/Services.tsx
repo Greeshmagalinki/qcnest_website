@@ -7,6 +7,19 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 export default function Services() {
   const servicesList = [
     {
+      title: "Full-Time Project Quality Management",
+      image: "/services-pmc.png",
+      description:
+        "Dedicated Quality Management throughout the project lifecycle. QCNEST partners with developers, builders, and contractors as an independent consultant providing continuous quality oversight.",
+      points: [
+        "Full-time on-site QA/QC Engineers",
+        "Pre-emptive Defect Prevention",
+        "Specification Adherence Monitoring",
+        "Daily & Weekly Quality Reports",
+        "Rework Minimization",
+      ],
+    },
+    {
       title: "Flat Handover Inspection",
       image: "/services-handover.png",
       description:
@@ -20,29 +33,28 @@ export default function Services() {
       ],
     },
     {
-      title: "Ongoing Site Quality Inspection",
-      image: "/services-ongoing.png",
+      title: "Project Management Service",
+      image: "/services-project-management.png",
       description:
-        "Regular inspections during construction to verify workmanship, monitor progress, and detect issues before they become covered up and costly to rectify.",
+        "Complete project management from design coordination and approvals through execution, quality control and handover.",
       points: [
-        "Concrete & Structural Checks",
-        "Brickwork & Plaster Audits",
-        "Material Verification",
-        "Phase-wise Quality Clearances",
-        "Contractor Compliance Audits",
+        "Execution supervision: work sequencing, manpower & material tracking, and contractor coordination at site",
+        "Project scheduling & critical path (CPM) monitoring",
+        "Site quality checks against IS codes & approved specifications",
+        "Progress reports, variation tracking & risk escalation",
       ],
     },
     {
-      title: "Full-Time Project Quality Management (PMC Partnership)",
-      image: "/services-pmc.png",
+      title: "Periodic Construction Quality Audits",
+      image: "/services-audit.png",
       description:
-        "Dedicated Quality Management throughout the project lifecycle. QCNEST partners with developers, builders, and contractors as an independent consultant providing continuous quality oversight.",
+        "Scheduled independent audits to maintain construction excellence. Quality is monitored continuously rather than only at project completion. Audits can be weekly, fortnightly, or monthly.",
       points: [
-        "Full-time on-site QA/QC Engineers",
-        "Pre-emptive Defect Prevention",
-        "Specification Adherence Monitoring",
-        "Daily & Weekly Quality Reports",
-        "Rework Minimization",
+        "Scheduled Quality Benchmarks",
+        "Weekly/Monthly Site Audits",
+        "Corrective Action Requests",
+        "Developer/Contractor Alignment",
+        "Independent Compliance Rating",
       ],
     },
     {
@@ -59,16 +71,29 @@ export default function Services() {
       ],
     },
     {
-      title: "Periodic Construction Quality Audits",
-      image: "/services-audit.png",
+      title: "Architectural & Structural Design",
+      image: "/services-architectural-design.png",
       description:
-        "Scheduled independent audits to maintain construction excellence. Quality is monitored continuously rather than only at project completion. Audits can be weekly, fortnightly, or monthly.",
+        "Complete design services from concept planning to construction-ready drawings.",
       points: [
-        "Scheduled Quality Benchmarks",
-        "Weekly/Monthly Site Audits",
-        "Corrective Action Requests",
-        "Developer/Contractor Alignment",
-        "Independent Compliance Rating",
+        "Residential floor plans & space planning as per local building norms",
+        "Front elevations, sections & 3D views",
+        "Structural design of footings, columns, beams & slabs as per IS 456 / IS 1893",
+        "Reinforcement detailing & bar bending schedules (BBS)",
+        "Electrical, plumbing & staircase detailing drawings",
+      ],
+    },
+    {
+      title: "Quantity Surveying & Cost Estimation",
+      image: "/services-quantity-surveying.png",
+      description:
+        "Accurate quantity take-off and detailed budgeting to keep your construction cost under control.",
+      points: [
+        "Detailed quantity take-off from approved drawings",
+        "BOQ preparation & rate analysis based on current market rates",
+        "Cost estimation & detailed budget planning to avoid overruns",
+        "Contractor bill checking with site measurements for accurate payments",
+        "Cost-saving suggestions through material optimisation & wastage control",
       ],
     },
     {
@@ -132,7 +157,7 @@ export default function Services() {
             Our Services
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0B2E59] tracking-tight">
-            Seven Specialized Pillars. One Unified Promise.
+            Eight Specialized Pillars. One Unified Promise.
           </h2>
           <div className="w-12 h-1 bg-[#0B8A4A] mx-auto mt-4 rounded" />
           <p className="text-slate-500 text-sm sm:text-base font-medium pt-2">
@@ -151,7 +176,7 @@ export default function Services() {
               className={`w-10 h-10 sm:w-12 sm:h-12 rounded-full flex items-center justify-center shadow-lg transition-all duration-300 cursor-pointer ${
                 currentIndex === 0
                   ? "bg-slate-200 text-slate-400 cursor-not-allowed opacity-50"
-                  : "bg-[#E06A3B] text-white hover:bg-[#c0562e] hover:scale-105"
+                  : "bg-[#0B2E59] text-white hover:bg-[#061C37] hover:scale-105"
               }`}
               aria-label="Previous Slide"
             >
@@ -221,10 +246,10 @@ export default function Services() {
                           key={pIndex}
                           className="flex items-center gap-3 text-slate-700 text-xs sm:text-sm font-semibold"
                         >
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#E06A3B] shrink-0" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#0B8A4A] shrink-0" />
                           <span className="flex-1">{point}</span>
                           {pIndex === service.points.length - 1 && (
-                            <span className="text-[#E06A3B] font-bold text-base select-none">
+                            <span className="text-[#0B8A4A] font-bold text-base select-none">
                               →
                             </span>
                           )}
@@ -244,7 +269,7 @@ export default function Services() {
                 key={i}
                 onClick={() => setCurrentIndex(i)}
                 className={`w-2.5 h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
-                  currentIndex === i ? "bg-[#E06A3B] w-6" : "bg-slate-200 hover:bg-slate-300"
+                  currentIndex === i ? "bg-[#0B8A4A] w-6" : "bg-slate-200 hover:bg-slate-300"
                 }`}
                 aria-label={`Go to slide ${i + 1}`}
               />

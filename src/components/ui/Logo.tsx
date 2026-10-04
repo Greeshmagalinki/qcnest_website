@@ -23,7 +23,7 @@ export default function Logo({ className = "", variant = "light" }: LogoProps) {
       <div className="flex items-center w-full gap-2 mt-1">
         <div className={`flex-1 border-t ${lineColor}`} />
         <span className={`text-[8px] sm:text-[9px] font-semibold tracking-[0.16em] uppercase ${subtitleColor} whitespace-nowrap`}>
-          Quality Management Service
+          Construction Management Service
         </span>
         <div className={`flex-1 border-t ${lineColor}`} />
       </div>
